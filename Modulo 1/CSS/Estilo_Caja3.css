@@ -1,0 +1,14 @@
+.ficha {
+    position: relative;
+    width: 260px;
+    min-height: 90px;
+    padding: 20px;
+    border: 2px solid steelblue;
+}
+.etiqueta {
+    top: 30px;
+    right: 12px;
+    padding: 8px 8px;
+    border: px solid rgba(223, 79, 12, 0);
+    background-color: moccasin;
+}

@@ -1,0 +1,17 @@
+/*Estilos de toda la pagina */
+body {
+    background-color: #9aeaf5;
+    font-family: Arial, sans-serif;
+}
+
+/*Estilos de los titulos principales */
+h1{
+    color: rgb(44, 96, 190);
+    font-size: 32px;
+}
+
+/* Estilos de los titulos principales */
+p {
+    color: rgb(47, 5, 236);
+    font-size: 18px;
+}
